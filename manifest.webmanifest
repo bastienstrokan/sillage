@@ -1,0 +1,10 @@
+{
+  "name": "Sillage · Bibliothèque personnelle",
+  "short_name": "Sillage",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e8",
+  "theme_color": "#f4f0e8",
+  "lang": "fr",
+  "description": "Une bibliothèque personnelle pour capturer, relier et mémoriser ses connaissances."
+}
